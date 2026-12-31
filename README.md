@@ -58,7 +58,7 @@
 
 | 插件 | 用途 | 安装方式 | 权限 / 风险 | 最近验证 |
 |---|---|---|---|---|
-| 待补充 |  |  |  |  |
+| [DSH Explore](https://github.com/beacon-ai-labs/dsh-explore) | 在对话中搜互动作品，在侧栏试玩，按原作生成带出处的改编提示词草稿 | `dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore` | 访问在线目录和独立预览域，配置保存在本地，默认发送可关闭的基础统计。公开浏览免登录，发布需登录 | 2026-12-31，DSH Web 0.4.0-rc.2，macOS |
 
 ### 记忆、上下文与会话
 
